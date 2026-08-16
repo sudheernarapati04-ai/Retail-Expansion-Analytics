@@ -1,0 +1,4 @@
+city,state_code,population,median_household_income,poverty_rate,unemployment_rate,median_age,population_growth_pct,income_score,poverty_score,unemployment_score,growth_score,economic_score,economic_rank,market_size_score,market_economics_score,market_economics_rank
+Denver,CO,718877,94718,11.24,4.88,35.3,0.42,100.0,100.0,2.0408163265305745,0.0,50.408163265306115,2,100.0,65.28571428571428,1
+Raleigh,NC,481031,85395,11.89,4.4,34.7,2.41,51.55121342825962,84.5605700712589,100.0,100.0,82.37747804272968,1,25.03096838860363,65.17352514649185,2
+Tampa,FL,401618,75475,15.45,4.89,35.9,1.44,0.0,0.0,0.0,51.256281407035175,15.376884422110551,3,0.0,10.763819095477386,3
